@@ -7,7 +7,7 @@ https://rfappiautomation-gowqqd6hnnfvjxdhqujs4a.streamlit.app
 
 A professional Streamlit dashboard project that turns synthetic customer RFQs into priced, prioritized, and email-ready sales quote recommendations.
 
-This project is designed for a resume, portfolio, GitHub, and Streamlit Community Cloud demo. It shows how Python, analytics, machine learning, and optional generative AI can support a realistic quote-to-cash business workflow.
+This project shows how Python, analytics, machine learning, and optional generative AI can support a realistic quote-to-cash business workflow.
 
 ## Project Highlights
 
@@ -20,7 +20,6 @@ This project is designed for a resume, portfolio, GitHub, and Streamlit Communit
 - Plotly charts for quote value, urgency, win probability, customer segment, priority mix, and supplier risk
 - Quote email generator with optional OpenAI support and a template fallback
 - Download button for `final_quotes.csv`
-- Resume bullets and interview talking points included in `docs/`
 
 ## Business Problem
 
@@ -64,9 +63,6 @@ rfq-ai-automation/
 |   |-- final_quotes.csv
 |
 |-- docs/
-|   |-- resume_bullets.md
-|   |-- interview_talking_points.md
-|
 |-- screenshots/
 |   |-- README_PLACEHOLDER.txt
 ```
