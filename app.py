@@ -550,7 +550,6 @@ def main() -> None:
             "Charts",
             "Email Generator",
             "CSV Download",
-            "Resume Summary",
         ]
     )
 
@@ -571,8 +570,6 @@ def main() -> None:
     with tabs[7]:
         show_export_center(final_quotes, output_path)
     with tabs[8]:
-        show_resume_summary()
-
 
 if __name__ == "__main__":
     main()
