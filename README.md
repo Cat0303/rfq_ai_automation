@@ -61,8 +61,6 @@ rfq-ai-automation/
 |-- outputs/
 |   |-- .gitkeep
 |   |-- final_quotes.csv
-|
-|-- docs/
 |-- screenshots/
 |   |-- README_PLACEHOLDER.txt
 ```
@@ -186,11 +184,6 @@ The app still runs fully without this key.
 4. Set the main file path to `app.py`.
 5. Deploy the app.
 6. Add `OPENAI_API_KEY` as an optional secret only if you want AI-generated emails.
-
-
-**AI-Powered RFQ Automation & Sales Quote Intelligence Dashboard**
-
-Built a Streamlit RFQ automation dashboard using Python, Pandas, scikit-learn, and Plotly to match customer quote requests with parts catalog data, apply pricing rules, predict win probability, prioritize sales opportunities, and generate quote-ready customer emails
 
 ## Future Improvements
 
