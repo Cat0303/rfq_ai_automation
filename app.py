@@ -569,7 +569,5 @@ def main() -> None:
         show_email_generator(final_quotes)
     with tabs[7]:
         show_export_center(final_quotes, output_path)
-    with tabs[8]:
-
 if __name__ == "__main__":
     main()
