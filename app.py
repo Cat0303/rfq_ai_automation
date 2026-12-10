@@ -525,14 +525,6 @@ def show_export_center(quotes: pd.DataFrame, output_path: str) -> None:
     st.success(f"Final quotes are also saved locally at: {output_path}")
 
 
-def show_resume_summary() -> None:
-    st.subheader("Resume and Interview Summary")
-    resume_tab, interview_tab = st.tabs(["Resume Bullets", "Interview Talking Points"])
-    with resume_tab:
-        st.markdown(read_doc("resume_bullets.md"))
-    with interview_tab:
-        st.markdown(read_doc("interview_talking_points.md"))
-
 
 def main() -> None:
     st.title("AI-Powered RFQ Automation & Sales Quote Intelligence Dashboard")
